@@ -1,0 +1,498 @@
+{
+  "epics": {
+    "setup": {
+      "key": "CAREER-1",
+      "summary": "Project Setup & Documentation",
+      "owner": "Muhammad Ahmed"
+    },
+    "auth": {
+      "key": "CAREER-2",
+      "summary": "Authentication & RBAC",
+      "owner": "Syed Muhammad Labeed Ali"
+    },
+    "resumes": {
+      "key": "CAREER-3",
+      "summary": "Resume Management",
+      "owner": "Syed Muhammad Labeed Ali"
+    },
+    "jobs": {
+      "key": "CAREER-4",
+      "summary": "Job Board & Search",
+      "owner": "Syed Abdul Ahad"
+    },
+    "tracker": {
+      "key": "CAREER-5",
+      "summary": "Application Tracker Board",
+      "owner": "Syed Abdul Ahad"
+    },
+    "dashboard": {
+      "key": "CAREER-6",
+      "summary": "Analytics Dashboard",
+      "owner": "Syed Abdul Ahad"
+    },
+    "sqa": {
+      "key": "CAREER-7",
+      "summary": "Automated SQA & Testing",
+      "owner": "Abdul Ahad"
+    },
+    "eval": {
+      "key": "CAREER-8",
+      "summary": "Final Presentation & Evaluation",
+      "owner": "Farah Shahbaz"
+    }
+  },
+  "items": [
+    {
+      "key": "CAREER-9",
+      "epic": "setup",
+      "sprint": 1,
+      "type": "Story",
+      "points": 3,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "docs",
+        "brd",
+        "owner-farah"
+      ],
+      "summary": "Write Business Requirements Document (BRD)",
+      "description": "Intended Owner: Farah Shahbaz\nComplete BRD covering objectives, scope, stakeholders, BR-01 to BR-08, risks, and sign-off."
+    },
+    {
+      "key": "CAREER-10",
+      "epic": "setup",
+      "sprint": 1,
+      "type": "Story",
+      "points": 5,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "docs",
+        "fsd",
+        "owner-farah"
+      ],
+      "summary": "Write Functional Specification Document (FSD)",
+      "description": "Intended Owner: Farah Shahbaz\nComplete FSD with architecture diagram, ER schema, API endpoints, FR-01 to FR-12, NFRs, and automated SQA strategy."
+    },
+    {
+      "key": "CAREER-11",
+      "epic": "setup",
+      "sprint": 1,
+      "type": "Task",
+      "points": 2,
+      "priority": "High",
+      "assignMe": true,
+      "labels": [
+        "jira",
+        "scrum",
+        "owner-ahmed"
+      ],
+      "summary": "Configure Jira Scrum board, Epics & Sprints",
+      "description": "Intended Owner: Muhammad Ahmed\nConfigure Sprint 1 (Core Build) and Sprint 2 (SQA, Vercel & Release), link Epics, and organize 5-member ownership."
+    },
+    {
+      "key": "CAREER-12",
+      "epic": "setup",
+      "sprint": 1,
+      "type": "Task",
+      "points": 3,
+      "priority": "High",
+      "assignMe": true,
+      "labels": [
+        "setup",
+        "sqlite",
+        "owner-ahmed"
+      ],
+      "summary": "Initialize monorepo structure and SQLite database",
+      "description": "Intended Owner: Muhammad Ahmed\nConfigure Express backend, React+Vite frontend, built-in node:sqlite schema, and automatic demo seed data."
+    },
+    {
+      "key": "CAREER-13",
+      "epic": "auth",
+      "sprint": 1,
+      "type": "Story",
+      "points": 3,
+      "priority": "Highest",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "auth",
+        "owner-labeed"
+      ],
+      "summary": "Implement user registration & bcrypt hashing API",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST /api/auth/register with validation, duplicate email 409 check, bcryptjs hashing, and JWT token."
+    },
+    {
+      "key": "CAREER-14",
+      "epic": "auth",
+      "sprint": 1,
+      "type": "Story",
+      "points": 2,
+      "priority": "Highest",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "auth",
+        "owner-labeed"
+      ],
+      "summary": "Implement JWT login and /auth/me endpoints",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST /api/auth/login and GET /api/auth/me returning authenticated user profile."
+    },
+    {
+      "key": "CAREER-15",
+      "epic": "auth",
+      "sprint": 1,
+      "type": "Task",
+      "points": 2,
+      "priority": "Highest",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "security",
+        "owner-labeed"
+      ],
+      "summary": "Add role-based middleware (seeker vs recruiter)",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nProtect private routes (401) and restrict role-specific endpoints (403)."
+    },
+    {
+      "key": "CAREER-16",
+      "epic": "auth",
+      "sprint": 1,
+      "type": "Story",
+      "points": 3,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "frontend",
+        "auth",
+        "owner-syed-abdul-ahad"
+      ],
+      "summary": "Build Login and Register UI pages",
+      "description": "Intended Owner: Syed Abdul Ahad\nResponsive auth forms with validation messages, demo quick-fill buttons, and persistent JWT session."
+    },
+    {
+      "key": "CAREER-17",
+      "epic": "resumes",
+      "sprint": 1,
+      "type": "Story",
+      "points": 5,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "resumes",
+        "owner-labeed"
+      ],
+      "summary": "Build resume upload API with file validation",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST /api/resumes with multer, .pdf/.doc/.docx/.txt whitelist, 5MB limit, and UUID filenames."
+    },
+    {
+      "key": "CAREER-18",
+      "epic": "resumes",
+      "sprint": 1,
+      "type": "Story",
+      "points": 3,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "resumes",
+        "owner-labeed"
+      ],
+      "summary": "Build list, set-default, download & delete resume APIs",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nResume management endpoints enforcing owner authorization and recruiter applicant download access."
+    },
+    {
+      "key": "CAREER-19",
+      "epic": "resumes",
+      "sprint": 1,
+      "type": "Story",
+      "points": 5,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "frontend",
+        "resumes",
+        "owner-syed-abdul-ahad"
+      ],
+      "summary": "Build Resume Manager UI page",
+      "description": "Intended Owner: Syed Abdul Ahad\nUpload form, version tags, Default badge toggle, Download action, and Delete confirmation."
+    },
+    {
+      "key": "CAREER-20",
+      "epic": "jobs",
+      "sprint": 1,
+      "type": "Story",
+      "points": 3,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "jobs",
+        "owner-labeed"
+      ],
+      "summary": "Build jobs search, filter, bookmark & detail APIs",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nGET /api/jobs with keyword/location/type/category filters plus save/unsave bookmark toggle."
+    },
+    {
+      "key": "CAREER-21",
+      "epic": "jobs",
+      "sprint": 1,
+      "type": "Story",
+      "points": 3,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "recruiter",
+        "owner-labeed"
+      ],
+      "summary": "Build Recruiter job CRUD APIs",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST, PUT, DELETE /api/jobs restricted to recruiter role with validation."
+    },
+    {
+      "key": "CAREER-22",
+      "epic": "jobs",
+      "sprint": 1,
+      "type": "Story",
+      "points": 5,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "frontend",
+        "jobs",
+        "owner-syed-abdul-ahad"
+      ],
+      "summary": "Build Job Board, Search, Filters & Apply modal UI",
+      "description": "Intended Owner: Syed Abdul Ahad\nJob search bar, filter dropdowns, job cards, save toggle, detail view, and Apply modal with resume picker."
+    },
+    {
+      "key": "CAREER-23",
+      "epic": "jobs",
+      "sprint": 1,
+      "type": "Story",
+      "points": 5,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "frontend",
+        "recruiter",
+        "owner-syed-abdul-ahad"
+      ],
+      "summary": "Build Recruiter Job & Applicant Management UI",
+      "description": "Intended Owner: Syed Abdul Ahad\nCreate/edit/close/delete jobs and update candidate application stages."
+    },
+    {
+      "key": "CAREER-24",
+      "epic": "tracker",
+      "sprint": 1,
+      "type": "Story",
+      "points": 3,
+      "priority": "Highest",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "applications",
+        "owner-labeed"
+      ],
+      "summary": "Build Apply, duplicate check & update application APIs",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST /api/applications (409 duplicate check, 400 closed job), PATCH stage/notes/interview_date, DELETE withdraw."
+    },
+    {
+      "key": "CAREER-25",
+      "epic": "tracker",
+      "sprint": 1,
+      "type": "Story",
+      "points": 5,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "frontend",
+        "tracker",
+        "owner-syed-abdul-ahad"
+      ],
+      "summary": "Build 5-stage Application Tracker Board UI",
+      "description": "Intended Owner: Syed Abdul Ahad\nVisual board (Saved, Applied, Interview, Offer, Rejected), list toggle, stage controls, and notes editor."
+    },
+    {
+      "key": "CAREER-26",
+      "epic": "dashboard",
+      "sprint": 1,
+      "type": "Story",
+      "points": 2,
+      "priority": "Medium",
+      "assignMe": false,
+      "labels": [
+        "backend",
+        "dashboard",
+        "owner-labeed"
+      ],
+      "summary": "Build dashboard summary analytics API",
+      "description": "Intended Owner: Syed Muhammad Labeed Ali\nGET /api/dashboard/summary returning role-specific KPI counts, stage breakdown, and recent activity."
+    },
+    {
+      "key": "CAREER-27",
+      "epic": "dashboard",
+      "sprint": 1,
+      "type": "Story",
+      "points": 3,
+      "priority": "Medium",
+      "assignMe": false,
+      "labels": [
+        "frontend",
+        "dashboard",
+        "owner-syed-abdul-ahad"
+      ],
+      "summary": "Build Dashboard UI with KPI cards & status chart",
+      "description": "Intended Owner: Syed Abdul Ahad\nKPI cards, stage distribution bars, upcoming interviews, and recent activity feed."
+    },
+    {
+      "key": "CAREER-28",
+      "epic": "sqa",
+      "sprint": 2,
+      "type": "Story",
+      "points": 5,
+      "priority": "Highest",
+      "assignMe": false,
+      "labels": [
+        "sqa",
+        "vitest",
+        "api",
+        "owner-abdul-ahad"
+      ],
+      "summary": "Create Vitest + Supertest unit & API automation suite",
+      "description": "Intended Owner: Abdul Ahad\nAutomated tests covering validators, auth, RBAC, resumes, jobs, duplicate apply, tracker updates, and dashboard with coverage."
+    },
+    {
+      "key": "CAREER-29",
+      "epic": "sqa",
+      "sprint": 2,
+      "type": "Story",
+      "points": 8,
+      "priority": "Highest",
+      "assignMe": false,
+      "labels": [
+        "sqa",
+        "playwright",
+        "e2e",
+        "owner-abdul-ahad"
+      ],
+      "summary": "Create Playwright E2E browser automation suite",
+      "description": "Intended Owner: Abdul Ahad\nAutomated Chromium E2E tests for Seeker and Recruiter journeys with HTML report and screenshots."
+    },
+    {
+      "key": "CAREER-30",
+      "epic": "sqa",
+      "sprint": 2,
+      "type": "Story",
+      "points": 3,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "sqa",
+        "postman",
+        "owner-abdul-ahad"
+      ],
+      "summary": "Create Postman collection with automated assertions",
+      "description": "Intended Owner: Abdul Ahad\nImportable Postman collection & environment with pm.test() assertions and JWT token chaining."
+    },
+    {
+      "key": "CAREER-31",
+      "epic": "sqa",
+      "sprint": 2,
+      "type": "Task",
+      "points": 2,
+      "priority": "Medium",
+      "assignMe": true,
+      "labels": [
+        "ci",
+        "github-actions",
+        "owner-ahmed"
+      ],
+      "summary": "Add GitHub Actions CI workflow for automated tests",
+      "description": "Intended Owner: Muhammad Ahmed\nCreate .github/workflows/ci.yml running automated API & E2E tests on every push and PR."
+    },
+    {
+      "key": "CAREER-32",
+      "epic": "sqa",
+      "sprint": 2,
+      "type": "Story",
+      "points": 3,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "sqa",
+        "rtm",
+        "owner-farah"
+      ],
+      "summary": "Prepare Test Plan, Manual Test Cases & RTM",
+      "description": "Intended Owner: Farah Shahbaz\nMap BR/FR requirements to automated and manual test cases with pass/fail status."
+    },
+    {
+      "key": "CAREER-33",
+      "epic": "sqa",
+      "sprint": 2,
+      "type": "Task",
+      "points": 3,
+      "priority": "High",
+      "assignMe": false,
+      "labels": [
+        "sqa",
+        "regression",
+        "owner-abdul-ahad"
+      ],
+      "summary": "Execute full regression run & verify defect fixes",
+      "description": "Intended Owner: Abdul Ahad\nRun full automated test suite, document defects, verify fixes, and capture report evidence."
+    },
+    {
+      "key": "CAREER-34",
+      "epic": "setup",
+      "sprint": 2,
+      "type": "Task",
+      "points": 3,
+      "priority": "High",
+      "assignMe": true,
+      "labels": [
+        "deploy",
+        "vercel",
+        "github",
+        "owner-ahmed"
+      ],
+      "summary": "Configure Vercel deployment & GitHub repository",
+      "description": "Intended Owner: Muhammad Ahmed\nAdd vercel.json, render.yaml (optional backend), Demo Mode fallback for instant Vercel live demo, and push to GitHub."
+    },
+    {
+      "key": "CAREER-35",
+      "epic": "eval",
+      "sprint": 2,
+      "type": "Story",
+      "points": 5,
+      "priority": "Highest",
+      "assignMe": false,
+      "labels": [
+        "presentation",
+        "deadline",
+        "owner-farah"
+      ],
+      "summary": "Build Final PowerPoint Presentation (.pptx)",
+      "description": "Intended Owner: Farah Shahbaz\nCreate polished evaluation slides covering architecture, BRD/FSD, Jira Sprints, live demo, and automated test results."
+    },
+    {
+      "key": "CAREER-36",
+      "epic": "eval",
+      "sprint": 2,
+      "type": "Task",
+      "points": 2,
+      "priority": "Highest",
+      "assignMe": true,
+      "labels": [
+        "demo",
+        "viva",
+        "deadline",
+        "owner-ahmed"
+      ],
+      "summary": "Conduct team dry-run & submit slides to CR",
+      "description": "Intended Owner: Muhammad Ahmed\nPrepare Viva Guide, rehearse with all 5 members on Jan 1, and submit final .pptx to CR before Jan 2 12:00 AM."
+    }
+  ]
+}

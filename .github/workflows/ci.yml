@@ -1,0 +1,56 @@
+name: CareerTrack Automated SQA Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  api-and-unit-tests:
+    name: Vitest Unit & API Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install backend dependencies
+        run: npm --prefix server ci || npm --prefix server install
+      - name: Run automated unit & API tests with coverage
+        run: npm --prefix server run test:coverage
+
+  frontend-build:
+    name: Build React Frontend (Vercel Check)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install frontend dependencies
+        run: npm --prefix client ci || npm --prefix client install
+      - name: Build production bundle
+        run: npm --prefix client run build
+
+  playwright-e2e:
+    name: Playwright E2E Browser Tests
+    runs-on: ubuntu-latest
+    needs: [api-and-unit-tests, frontend-build]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm --prefix server install
+      - run: npm --prefix client install
+      - run: npm install -D @playwright/test
+      - run: npx playwright install --with-deps chromium
+      - name: Run Playwright E2E suite
+        run: npx playwright test -c tests/e2e/playwright.config.js
+      - name: Upload Playwright HTML Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/

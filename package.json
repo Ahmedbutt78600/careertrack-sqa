@@ -1,0 +1,19 @@
+{
+  "name": "careertrack-sqa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CareerTrack — Job Application & Resume Tracking System (SQA Project)",
+  "scripts": {
+    "install:all": "npm.cmd --prefix server install && npm.cmd --prefix client install",
+    "dev:server": "npm.cmd --prefix server run dev",
+    "dev:client": "npm.cmd --prefix client run dev",
+    "build": "npm.cmd --prefix client run build",
+    "test:api": "npm.cmd --prefix server test",
+    "test:coverage": "npm.cmd --prefix server run test:coverage",
+    "test:e2e": "npx.cmd playwright test -c tests/e2e/playwright.config.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
