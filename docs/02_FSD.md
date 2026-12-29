@@ -204,7 +204,8 @@ Per course evaluation guidelines, SQA testing focuses **exclusively on Automated
    - Generates terminal summary + code coverage report (`v8`).
 2. **End-to-End (E2E) UI Automation (`Playwright`)**
    - Launches real Chromium browser against running app.
-   - Covers complete user journeys: Auth validation & login, Resume upload & default switch, Job search/filter & save, Apply to job, Kanban status move & notes edit, Recruiter job creation & applicant stage update.
+   - Covers 3 user journeys: (1) invalid login error; (2) Job Seeker login, dashboard, job search, resume upload & delete, tracker columns, logout; (3) Recruiter login, job creation & deletion.
+   - Resume default switch, job bookmark, apply to job, and application status & notes updates are covered by the API integration tests (Vitest + Supertest).
    - Produces interactive **Playwright HTML Report** with screenshots and traces.
 3. **API Collection Testing (`Postman`)**
    - Importable `tests/postman/CareerTrack.postman_collection.json` + environment file containing automated JavaScript assertions (`pm.test(...)`) checking status codes, JSON schemas, token chaining, and RBAC errors.
