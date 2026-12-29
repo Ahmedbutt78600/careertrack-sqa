@@ -370,6 +370,10 @@ export async function demoRequest(path, { method = 'GET', body, token } = {}) {
     const file = body.get('file');
     if (title.length < 2) fail(400, 'Resume title must be at least 2 characters.');
     if (!file) fail(400, 'Please attach a resume file.');
+    if (!/\.(pdf|docx?|txt)$/i.test(file.name)) {
+      fail(400, 'Invalid file type. Allowed types: .pdf, .doc, .docx, .txt');
+    }
+    if (file.size > 5 * 1024 * 1024) fail(413, 'File is too large. Maximum allowed size is 5 MB.');
     const userResumes = state.resumes.filter((r) => r.user_id === user.id);
     const isDefault = userResumes.length === 0 || body.get('is_default') === 'true' ? 1 : 0;
     if (isDefault) userResumes.forEach((r) => (r.is_default = 0));
