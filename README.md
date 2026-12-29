@@ -4,6 +4,8 @@
 
 CareerTrack is a clean, full-stack web platform for managing resumes, searching & applying to jobs, and tracking applications across a 5-stage visual board — built with a **4-layer automated SQA environment** and managed via **Jira Scrum**.
 
+**Live demo:** https://careertrack-sqa-uk57.vercel.app/login (frontend in Demo Mode with browser-persisted sample data)
+
 ---
 
 ## Team Members (5)
