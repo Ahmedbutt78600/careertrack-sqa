@@ -61,7 +61,7 @@ export function RegisterPage() {
               minLength={2}
               value={form.fullName}
               onChange={(e) => setForm({ ...form, fullName: e.target.value })}
-              placeholder="Syed Muhammad Labeed Ali"
+              placeholder="Syed Muhammad Labeeb Ali"
               className="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100"
             />
           </div>

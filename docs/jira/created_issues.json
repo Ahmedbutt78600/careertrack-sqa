@@ -8,12 +8,12 @@
     "auth": {
       "key": "CAREER-2",
       "summary": "Authentication & RBAC",
-      "owner": "Syed Muhammad Labeed Ali"
+      "owner": "Syed Muhammad Labeeb Ali"
     },
     "resumes": {
       "key": "CAREER-3",
       "summary": "Resume Management",
-      "owner": "Syed Muhammad Labeed Ali"
+      "owner": "Syed Muhammad Labeeb Ali"
     },
     "jobs": {
       "key": "CAREER-4",
@@ -120,7 +120,7 @@
         "owner-labeed"
       ],
       "summary": "Implement user registration & bcrypt hashing API",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST /api/auth/register with validation, duplicate email 409 check, bcryptjs hashing, and JWT token."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nPOST /api/auth/register with validation, duplicate email 409 check, bcryptjs hashing, and JWT token."
     },
     {
       "key": "CAREER-14",
@@ -136,7 +136,7 @@
         "owner-labeed"
       ],
       "summary": "Implement JWT login and /auth/me endpoints",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST /api/auth/login and GET /api/auth/me returning authenticated user profile."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nPOST /api/auth/login and GET /api/auth/me returning authenticated user profile."
     },
     {
       "key": "CAREER-15",
@@ -152,7 +152,7 @@
         "owner-labeed"
       ],
       "summary": "Add role-based middleware (seeker vs recruiter)",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nProtect private routes (401) and restrict role-specific endpoints (403)."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nProtect private routes (401) and restrict role-specific endpoints (403)."
     },
     {
       "key": "CAREER-16",
@@ -184,7 +184,7 @@
         "owner-labeed"
       ],
       "summary": "Build resume upload API with file validation",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST /api/resumes with multer, .pdf/.doc/.docx/.txt whitelist, 5MB limit, and UUID filenames."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nPOST /api/resumes with multer, .pdf/.doc/.docx/.txt whitelist, 5MB limit, and UUID filenames."
     },
     {
       "key": "CAREER-18",
@@ -200,7 +200,7 @@
         "owner-labeed"
       ],
       "summary": "Build list, set-default, download & delete resume APIs",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nResume management endpoints enforcing owner authorization and recruiter applicant download access."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nResume management endpoints enforcing owner authorization and recruiter applicant download access."
     },
     {
       "key": "CAREER-19",
@@ -232,7 +232,7 @@
         "owner-labeed"
       ],
       "summary": "Build jobs search, filter, bookmark & detail APIs",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nGET /api/jobs with keyword/location/type/category filters plus save/unsave bookmark toggle."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nGET /api/jobs with keyword/location/type/category filters plus save/unsave bookmark toggle."
     },
     {
       "key": "CAREER-21",
@@ -248,7 +248,7 @@
         "owner-labeed"
       ],
       "summary": "Build Recruiter job CRUD APIs",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST, PUT, DELETE /api/jobs restricted to recruiter role with validation."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nPOST, PUT, DELETE /api/jobs restricted to recruiter role with validation."
     },
     {
       "key": "CAREER-22",
@@ -296,7 +296,7 @@
         "owner-labeed"
       ],
       "summary": "Build Apply, duplicate check & update application APIs",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nPOST /api/applications (409 duplicate check, 400 closed job), PATCH stage/notes/interview_date, DELETE withdraw."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nPOST /api/applications (409 duplicate check, 400 closed job), PATCH stage/notes/interview_date, DELETE withdraw."
     },
     {
       "key": "CAREER-25",
@@ -328,7 +328,7 @@
         "owner-labeed"
       ],
       "summary": "Build dashboard summary analytics API",
-      "description": "Intended Owner: Syed Muhammad Labeed Ali\nGET /api/dashboard/summary returning role-specific KPI counts, stage breakdown, and recent activity."
+      "description": "Intended Owner: Syed Muhammad Labeeb Ali\nGET /api/dashboard/summary returning role-specific KPI counts, stage breakdown, and recent activity."
     },
     {
       "key": "CAREER-27",

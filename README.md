@@ -87,8 +87,27 @@ For **Postman**, import:
 ---
 
 ## Documentation
+**Final files for evaluation** are in [`Submission/`](Submission):
+- Presentation (`CareerTrack_SQA_Presentation.pptx`)
+- BRD, FSD, Test Plan & RTM
+- Manual Test Cases (SIT), UAT Test Cases, Test Execution Report, Defect Report
+- `Member_Test_Results/`: the original result file from each tester
+
+**Working files:**
 - [BRD](docs/01_BRD.md)
 - [FSD](docs/02_FSD.md)
 - [Test Plan & RTM](docs/03_Test_Plan_and_RTM.md)
 - [Viva Cheat-Sheet](docs/04_Viva_Guide.md)
 - [Jira Scrum CSV Backup](docs/jira/careertrack_scrum_import.csv)
+
+---
+
+## Folder Structure
+| Folder | Contents |
+|---|---|
+| `Submission/` | Final presentation and Word documents |
+| `client/` | React frontend |
+| `server/` | Express backend, SQLite database, unit and API tests |
+| `tests/` | Playwright E2E tests and Postman collection |
+| `docs/` | Markdown documents, Jira backup, screenshots |
+| `Archive/` | Old presentation version |
