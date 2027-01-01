@@ -12,7 +12,7 @@ CareerTrack is a clean, full-stack web platform for managing resumes, searching 
 | Name | Role |
 |---|---|
 | **Muhammad Ahmed** | Team Lead / Scrum Master & Integration |
-| **Syed Muhammad Labeed Ali** | Backend & Database Developer |
+| **Syed Muhammad Labeeb Ali** | Backend & Database Developer |
 | **Syed Abdul Ahad** | Frontend & UI Developer |
 | **Abdul Ahad** | Automation & API QA Lead |
 | **Farah Shahbaz** | Business Analyst & Manual QA Lead |

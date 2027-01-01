@@ -23,7 +23,7 @@ Job seekers frequently manage dozens of job applications, multiple versions of r
 | # | Name | Role | Key Responsibilities |
 |---|---|---|---|
 | 1 | **Muhammad Ahmed** | Team Lead / Scrum Master & Integration | Jira Scrum/Sprint management, system integration, demo coordination |
-| 2 | **Syed Muhammad Labeed Ali** | Backend & Database Developer | REST APIs (Express.js), SQLite database, authentication, file upload |
+| 2 | **Syed Muhammad Labeeb Ali** | Backend & Database Developer | REST APIs (Express.js), SQLite database, authentication, file upload |
 | 3 | **Syed Abdul Ahad** | Frontend & UI Developer | React UI, dashboard, job search, Kanban application tracker |
 | 4 | **Abdul Ahad** | Automation & API QA Lead | Playwright E2E, Vitest/Supertest automation, Postman suite, defect logging |
 | 5 | **Farah Shahbaz** | Business Analyst & Manual QA Lead | BRD, FSD, Test Plan, RTM, manual test verification, presentation slides |
@@ -114,7 +114,7 @@ Job seekers frequently manage dozens of job applications, multiple versions of r
 | Role | Name | Signature / Status |
 |---|---|---|
 | Team Lead | Muhammad Ahmed | Approved |
-| Backend Lead | Syed Muhammad Labeed Ali | Approved |
+| Backend Lead | Syed Muhammad Labeeb Ali | Approved |
 | Frontend Lead | Syed Abdul Ahad | Approved |
 | Automation QA Lead | Abdul Ahad | Approved |
 | BA / Manual QA Lead | Farah Shahbaz | Approved |

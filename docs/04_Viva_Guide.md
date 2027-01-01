@@ -16,7 +16,7 @@
 - **Explain:** Humne Jira Scrum (`CAREER` project) use kiya with **2 Sprints** (`Sprint 1: Core Build`, `Sprint 2: SQA, Vercel & Release`), **8 Epics**, aur **28 Stories/Tasks** mapped to 5 team members.
 - **Tech/CI:** GitHub repository + `.github/workflows/ci.yml` (push par automated tests run hote hain) + **Vercel** live frontend (`vercel.json`) with Demo Mode fallback.
 
-### 2. Syed Muhammad Labeed Ali — Backend & Database Lead
+### 2. Syed Muhammad Labeeb Ali — Backend & Database Lead
 - **Explain:** Backend **Node.js + Express.js** REST API hai aur database **Node.js built-in SQLite (`node:sqlite`)** hai (koi external DB server install karne ki zaroorat nahi — zero demo risk!).
 - **Security:** Passwords **bcryptjs** se hashed hain, authentication **JWT** se hoti hai, aur `requireRole('recruiter' | 'seeker')` se RBAC enforce hota hai (`401` / `403`).
 - **Validation:** Duplicate apply par **`409 Conflict`**, closed job apply par **`400 Bad Request`**, invalid resume extension (e.g. `.exe`, `.js`) reject hoti hai.
